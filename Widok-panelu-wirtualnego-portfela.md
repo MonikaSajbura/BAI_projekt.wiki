@@ -5,3 +5,4 @@ Bieżące saldo (podsumowanie)
 Przywrócenie stanu początkowego konta
 ### Dolna część:
 Historia transakcji
+Tu tabelka pokazująca historię wszystkich transakcji użytkownika
